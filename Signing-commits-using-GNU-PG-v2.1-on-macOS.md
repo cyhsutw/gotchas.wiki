@@ -45,3 +45,21 @@
     $ git config --global commit.gpgsign true      # always sign commit
     ```
 
+## Caveats
+
+#### Problem:
+
+```bash
+$ git commit
+error: gpg failed to sign the data
+fatal: failed to write commit object
+```
+
+#### Solution
+
+```bash
+$ killall gpg-agent # kill if needed
+$ gpg-agent --daemon
+```
+
+
