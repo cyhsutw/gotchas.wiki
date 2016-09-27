@@ -1,4 +1,4 @@
-# Notes on Git Credential
+# Notes on Git Credentials
 Git can store or cache your credentials so you don't need to type them every time.
 
 ## Types
